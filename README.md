@@ -87,6 +87,7 @@ Deze repository bevat de volledige documentatie van de opzet: van de hardware en
 │   ├── 4_7.SuperVanish_TAB.md
 │   ├── 4_8.GrimAC.md
 │   ├── 4_9.ViaVersion.md
+│   ├── 4_10.VillagerLobotimizer.md
 │   ├── 5.Datapacks.md
 │   ├── Plugins 26.1.2/
 │       ├── Plugins.txt       (Links van de plugins)
